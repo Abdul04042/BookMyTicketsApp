@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbarcontainer{
+    height: 50px;
+    width: 100%;
+    background-color: wheat;
+    border-bottom: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header{
+  font-size: x-large;
+    color: black;
+    
+}
+.main{
+    color: white;
+    background-color: black;
+    border-bottom: 2px solid white;
+}
+.menuItems{
+    display: flex;
+    
+}
+.navbarcontainer.logoblock{
+flex-basis: 40%;
+}
+.navbarcontainer.menuItems{
+    flex-basis: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+.navbarcontainer.menuItems a{
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;   
+}
+.navbarcontainer.menuItems a:hover{
+    border-bottom: 10px solid rgb(248, 64, 64);
+    transform: scale(1.05);
+
+}
+
+.slick-slide img{
+    padding: 40px;
+    width: 100%;
+    height:400px;
+    max-height: 400px;
+    object-fit: contain;
+    background-color: black;
+    
+}
+
+.slick-dots li button::before{
+    font-size: 10px;
+    background-color: black;
+    color: red;
+    border-radius: 4px;
+}
+.slick-dots li.slick-active button::before{
+    color:wheat;
+    opacity: 1;
+}
+.slick-prev:before,
+.slick-next:before{
+    color:white;
+    font-size: 24px;
+}
+
+.recommendedmovies{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    padding: 20px;
+    gap: 20px;
+    background-color: black;
+}
+.movie-card{
+    color: aliceblue;
+    font-size: small;
+    border-radius: 8px;
+    
+}
+
+.bottom-banner{
+display: flex;
+font-size: large;
+justify-content: center;
+align-items: center;
+border-top: 2px solid;
+border-bottom: 2px solid;
+border-left: 2px solid;
+border-right: 2px solid;
+padding: 15px;
+margin-top: 1.5rem;
+font-weight: bold;
+color: red;
+
+}
+.movie-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    justify-items: center;
+    gap: 20px;
+    background-color: black;
+}
+
+
+.movieDetails{
+    border: 1px solid #ccc;
+    padding: 10px;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    color: white;
+    width: 220px;
+}
+.title{
+    color:white;
+    display: flex;
+    
+
+    
+}
+
+.details{
+    justify-content: center;
+    display: flex;
+    color: blue;
+}
+.image{
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+    justify-content: center;
+    
+}

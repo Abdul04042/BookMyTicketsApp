@@ -1,0 +1,172 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "KGF Chapter 1",
+      "genre": "Action/Drama",
+      "seats": 70,
+      "img": "https://m.media-amazon.com/images/M/MV5BNDVlYWYzNDUtZTM3Ny00OTI5LThiZDQtNTA0YjFhMTE1YTdjXkEyXkFqcGc@._V1_.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Maalik",
+      "genre": "Action/Drama",
+      "seats": 100,
+      "img": "https://m.media-amazon.com/images/M/MV5BNWM5NWY5NGQtNWMwZC00NjgzLTk2ZWQtODQyYzhiNGM0ODUyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Saiyaara",
+      "genre": "Action/Drama/Romantic",
+      "seats": 90,
+      "img": "https://nettv4u.com/imagine/12-07-2025/saiyaara-movie-review.jpg?w=320"
+    },
+    {
+      "id": "4",
+      "title": "Ekkka",
+      "genre": "Action/Romantic",
+      "seats": 75,
+      "img": "https://images.filmibeat.com/img/popcorn/movie_posters/ekka-20241104181030-23219.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Metro...in Dino",
+      "genre": "Drama/Romantic",
+      "seats": 72,
+      "img": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/metro-in-dino-et00363553-1751606247.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Nilgiris",
+      "genre": "Adventutre/Drama",
+      "seats": 80,
+      "img": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/nilgiris-a-shared-wilderness-et00452219-1751616818.jpg"
+    },
+    {
+      "id": "7",
+      "title": "New York",
+      "genre": "Drama",
+      "seats": 80,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-Ny40LzEwICAxNDEgVm90ZXM%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00002514-wcvdgyhvvu-portrait.jpg"
+    },
+    {
+      "id": "8",
+      "title": "RockyAndRani",
+      "genre": "Romantic/Drama",
+      "seats": 80,
+      "img": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/rocky-aur-rani-kii-prem-kahaani-et00312549-1690269122.jpg"
+    },
+    {
+      "id": "9",
+      "title": "War",
+      "genre": "Action/Thriller",
+      "seats": 80,
+      "img": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/war-et00107162-14-10-2020-03-13-18.jpg"
+    },
+    {
+      "id": "10",
+      "title": "How to Train Your Dragon",
+      "genre": "Adventutre/Drama/Family",
+      "seats": 80,
+      "img": "https://assets-in.bmscdn.com/iedb/movies/images/extra/vertical_logo/mobile/thumbnail/xxlarge/how-to-train-your-dragon-et00420723-1752838835.jpg"
+    },
+    {
+      "id": "11",
+      "title": "SitaareZameen Par",
+      "genre": "Drama",
+      "seats": 80,
+      "img": "https://bollyspice.com/wp-content/uploads/2025/05/SZP-Poster-Post.jpeg"
+    }
+  ],
+  "sports": [
+    {
+      "id": "1",
+      "title": "Cricket",
+      "team": "RCB vs CSK",
+      "seats": 35000,
+      "img": "https://www.financialexpress.com/wp-content/uploads/2025/03/FotoJet-2025-03-28T111058.597.jpg",
+      "stadium": " M Chinnaswamy stadium"
+    },
+    {
+      "id": "2",
+      "title": "Cricket",
+      "team": "RR vs DC",
+      "seats": 50000,
+      "img": "https://d2al04l58v9bun.cloudfront.net/blog/wp-content/uploads/2023/04/06134036/IPL-2023-Match-11-RR-Vs-DC-Astrology-Predictions.jpg",
+      "stadium": "Arun Jaitley Stadium,"
+    },
+    {
+      "id": "3",
+      "title": "Cricket",
+      "team": "IND VS AUS",
+      "seats": 65000,
+      "img": "https://d16f573ilcot6q.cloudfront.net/wp-content/uploads/2024/11/BGT-IND-vs-AUS-Perth-Test.webp",
+      "stadium": "Optus Stadium"
+    },
+    {
+      "id": "4",
+      "title": "Cricket",
+      "team": "KKR VS SRH",
+      "seats": 30000,
+      "img": "https://d2al04l58v9bun.cloudfront.net/blog/wp-content/uploads/2025/04/01120213/Match-15-KKR-vs-SRH-.png",
+      "stadium": "Eden Gardens"
+    },
+    {
+      "id": "5",
+      "title": "Cricket",
+      "team": "PBKS vs LSG",
+      "seats": 40000,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtGIiojwz5ECcbH44gomAGQNB3BU-6u67vqw&s",
+      "stadium": "Ekana Cricket Stadium"
+    },
+    {
+      "id": "6",
+      "title": "Football",
+      "team": "Barcelona vs Arsenal",
+      "seats": 45000,
+      "img": "https://www.fcbarcelona.com/photo-resources/2023/05/17/46cdbf45-84f4-40bd-b362-39c7e53cb5b2/3200x2000-arsenal.jpg?width=312&height=184",
+      "stadium": "Emirates Stadium"
+    },
+    {
+      "id": "7",
+      "title": "Football",
+      "team": "Portugal vs Spain",
+      "seats": 70000,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvrsIlCHW5S6QvhV8RXjKhklh4W-B-p0s-Bg&s",
+      "stadium": "Allianz Arena"
+    },
+    {
+      "id": "8",
+      "title": "Football",
+      "team": "Liverpool vs Chelsea",
+      "seats": 55000,
+      "img": "https://i2-prod.football.london/incoming/article17853966.ece/ALTERNATES/s1200b/0_chelseablog.jpg",
+      "stadium": "Stamford Bridge"
+    },
+    {
+      "id": "9",
+      "title": "Football",
+      "team": "BFC vs FCGOA",
+      "seats": 15000,
+      "img": "https://www.indiansuperleague.com/static-assets/waf-images/e9/d2/80/4-3/kprHm8FCQ1.png?v=100.71&w=1024",
+      "stadium": "Kanteerava stadium "
+    },
+    {
+      "id": "10",
+      "title": "Football",
+      "team": "Juventus vs Man City",
+      "seats": 60000,
+      "img": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1920,h_1080,x_0,y_0/c_fill,w_1440,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01jykw91zg9vr3n15b1g.jpg",
+      "stadium": "Camping World Stadium"
+    },
+    {
+      "id": "11",
+      "title": "Football",
+      "team": "Arselan vs Milan",
+      "seats": 60000,
+      "img": "https://mrfixitstips.co.uk/app/uploads/2025/07/Arsenal-v-AC-Milan.jpg",
+      "stadium": "National Stadium stadium"
+    }
+  ],
+  "booking": []
+}
